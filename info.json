@@ -1,0 +1,10 @@
+{
+    "animal1": {
+        "nome": "Felix",
+        "tipo": "gato"
+    },
+    "animal2": {
+        "nome": "Rex",
+        "tipo": "cachorro"
+    }
+}
